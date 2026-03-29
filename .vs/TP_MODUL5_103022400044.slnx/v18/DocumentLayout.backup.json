@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Shidiq\\Documents\\KPL\\TP_MODUL5_103022400044\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A56B4BAB-2DE8-4AF0-B726-85F314E9ED81}|TP_MODUL5_103022400044.csproj|c:\\users\\shidiq\\documents\\kpl\\tp_modul5_103022400044\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A56B4BAB-2DE8-4AF0-B726-85F314E9ED81}|TP_MODUL5_103022400044.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3B9AC1C9-BB40-F608-A4C5-FBFB14D986FF}|TP_MODUL5_103022400044.csproj|c:\\users\\shidiq\\documents\\kpl\\tp_modul5_103022400044\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9AC1C9-BB40-F608-A4C5-FBFB14D986FF}|TP_MODUL5_103022400044.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9AC1C9-BB40-F608-A4C5-FBFB14D986FF}|TP_MODUL5_103022400044.csproj|c:\\users\\shidiq\\documents\\kpl\\tp_modul5_103022400044\\datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9AC1C9-BB40-F608-A4C5-FBFB14D986FF}|TP_MODUL5_103022400044.csproj|solutionrelative:datageneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataGeneric.cs",
+              "DocumentMoniker": "C:\\Users\\Shidiq\\Documents\\KPL\\TP_MODUL5_103022400044\\DataGeneric.cs",
+              "RelativeDocumentMoniker": "DataGeneric.cs",
+              "ToolTip": "C:\\Users\\Shidiq\\Documents\\KPL\\TP_MODUL5_103022400044\\DataGeneric.cs",
+              "RelativeToolTip": "DataGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T20:35:01.836Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
